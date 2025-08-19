@@ -44,7 +44,7 @@
 // lets say we want age to be eigther a number or a string all we have to do is to write the union operation which is a vertical straight light(|) note this is the same or operator in any conditional statement in PerformanceNavigationTiming.so we can say age: number | string | boolean.
 
 // you can also use union in array that want to accept more than one data type.for example function dosomething(x: (string | number))[] {
-// 	x[1]=0 so even if we say x=1 it is still valid cause we have declared x to be a number or a string
+// 	x[1]=0 so even if we say x=1 it is still valdi cause we have declared x to be a number or a string
 // }we can archieve this by adding a parenthesis()
 
 //  INTERSECTIONS
@@ -150,15 +150,104 @@
 
 // export default App
 
-//            HOW TO USE TYPESCRIPT IN USESTATE HOOK
-// to know the type to use for example.
+// how to write types
 
-function Beginer(){
-const [count, setCount] = useState<string|number>(0) by default the type is a number cause the usestate hook is 0 for we specify a type we add angular BiBracket(<>) in front of the useState hook just like this useState<string|number>(0) same for other hooks.
-    return(
-{count}
-    )
-}
+// type BeginerProps = {
+//     user:user
+// }
+// type user = {
+//     name: string,
+//     age: number
+    
+// }
 
-export default Beginer
+// export function Beginer({user}: BeginerProps) {
+// //     return(
+// //         <div>
+// //            {JASON.stribyfy(user)}
+// //         </div>
+// //     )
 
+// // }
+
+// u
+// USING UNIONS
+
+
+// type BeginerProps = {
+//     color:"red" | "blue" | "purple",
+//     size:"sm" | "md" | "lg",
+// }
+
+// const colorMap = {
+//     red:"bg-red-500",
+//     blue:"bg-blue-500",
+//     purple: "bg-purple-500"
+    
+//
+// }
+
+// const sizeMap = {
+//     sm:"w-12 h-12",
+//     md:"w-36 h-36",
+//     lg:"w-72 h-72",
+// }
+// we can do this for any CSS class name
+// export function Beginer({color,size}: BeginerProps) {
+// //     return(
+// //         <div>
+// //          
+// //         </div>
+// //     )
+
+// // }
+{/* <div className={colorMap{color} + sizeMap{size}}>
+    hello
+</div> */}
+
+// union types can nice especially when working with tailwind
+
+// typeScript for event handlng
+// for example  for onClick you can over the mouse to the event element and react will show you the type to use for the event
+
+// function App() {
+  // function alertMessage(message: string) {
+  //   alert(message)
+  // }
+//   const users = [
+//     {name:"austin", age:26},
+//     {name:"cater", age:24},
+//     {name:"Julia", age:23},
+    //   ]
+    
+  //   function handleClick(e: React.MouseEvent<HTMLInputElement, MouseEvent>) {
+        
+  //   }
+
+  // return (
+  //   <>
+      {/* {users.map((user) => { */}
+    {/* //     <Beginer user={user}/> you don't need to bbe explicite when doing a map statement
+    {/* //   } */}
+
+      {/* )
+
+      } */} 
+      {/* <Beginer text={"Hello"} count={0}/> */}
+
+          {/* <Beginer alertMessage ={alertMessage}/> */}
+          
+          {/* <input onClick={(e)=>handleClick(e)} />
+    </>
+
+  )
+
+} */}
+
+      {/* if you  true want to make an object or array read only. Typescripe as a feature called as const you can add after the decouration of the variable for example 
+      const number = [1,2,3] as const
+      same for object const myObject ={age:46} as const 
+myObject.age=9 it will throw an error because it as been set as read only. */}
+
+      {/* GENERIC FUNCTION */}
+{/* A generic function is one that can work with multiple data type instead of just one. */}
